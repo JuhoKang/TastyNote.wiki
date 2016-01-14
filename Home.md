@@ -1,3 +1,3 @@
 # Welcome to the TastyNote wiki!
 
-Feel free to submit issues.
+Please feel free to TastyNote.
