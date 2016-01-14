@@ -1,6 +1,4 @@
-# List of base references
-
-### Android
+# Android
 * <https://developers.google.com/drive/>
 * <https://github.com/googledrive/android-demos>
 * <https://github.com/googledrive/android-quickstart>
